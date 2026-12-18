@@ -1,0 +1,37 @@
+<FIToFICstmrCdtTrf>
+  <GrpHdr>
+    <MsgId>PMT-EXC-20261014-00006</MsgId>
+    <CreDtTm>2026-03-25T16:49:49Z</CreDtTm>
+    <NbOfTxs>1</NbOfTxs>
+  </GrpHdr>
+  <CdtTrfTxInf>
+    <PmtId>
+      <EndToEndId>E2E-93548B90</EndToEndId>
+    </PmtId>
+    <IntrBkSttlmAmt Ccy="AUD">52785.61</IntrBkSttlmAmt>
+    <Dbtr>
+      <Nm>Falcon Freight Systems</Nm>
+    </Dbtr>
+    <DbtrAgt>
+      <FinInstnId><BICFI>CITIUS33XXX</BICFI></FinInstnId>
+    </DbtrAgt>
+    <CdtrAgt>
+      <FinInstnId><BICFI>HSBCHKHHXXX</BICFI></FinInstnId>
+    </CdtrAgt>
+    <Cdtr>
+      <Nm>Orion Commodities Inc</Nm>
+    </Cdtr>
+    <RmtInf>
+      <Ustrd>Invoice 4432, PO 5374</Ustrd>
+    </RmtInf>
+  </CdtTrfTxInf>
+  <ExceptionDetail>
+    <ExceptionCode>LEDGER_DISCREPANCY</ExceptionCode>
+    <Reason>Settled amount does not match ledger posting for reference</Reason>
+    <ReferenceValue>
+      <field_name>IntrBkSttlmAmt</field_name>
+      <ledger_amount>52785.43</ledger_amount>
+      <within_tolerance>True</within_tolerance>
+    </ReferenceValue>
+  </ExceptionDetail>
+</FIToFICstmrCdtTrf>

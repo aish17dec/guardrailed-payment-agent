@@ -1,0 +1,32 @@
+<FIToFICstmrCdtTrf>
+  <GrpHdr>
+    <MsgId>PMT-EXC-20261014-00512</MsgId>
+    <CreDtTm>2026-04-12T15:45:19Z</CreDtTm>
+    <NbOfTxs>1</NbOfTxs>
+  </GrpHdr>
+  <CdtTrfTxInf>
+    <PmtId>
+      <EndToEndId>E2E-75B45F0E</EndToEndId>
+    </PmtId>
+    <IntrBkSttlmAmt Ccy="SGD">31180.97</IntrBkSttlmAmt>
+    <Dbtr>
+      <Nm>Crestline Manufacturing</Nm>
+    </Dbtr>
+    <DbtrAgt>
+      <FinInstnId><BICFI>HDFCINBBXXX</BICFI></FinInstnId>
+    </DbtrAgt>
+    <CdtrAgt>
+      <FinInstnId><BICFI>BNPAFRPPXXX</BICFI></FinInstnId>
+    </CdtrAgt>
+    <Cdtr>
+      <Nm>Harborlight Imports</Nm>
+    </Cdtr>
+    <RmtInf>
+      <Ustrd>Quarterly vendor payment, invoice 4721</Ustrd>
+    </RmtInf>
+  </CdtTrfTxInf>
+  <ExceptionDetail>
+    <ExceptionCode>CURRENCY_MISMATCH</ExceptionCode>
+    <Reason>Settlement currency does not match agreed contract currency</Reason>
+  </ExceptionDetail>
+</FIToFICstmrCdtTrf>

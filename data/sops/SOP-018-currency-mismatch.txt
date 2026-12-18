@@ -1,0 +1,37 @@
+SOP-018: Currency Mismatch Resolution
+Applies to: ExceptionCode = CURRENCY_MISMATCH
+
+Overview
+A currency mismatch occurs when the settlement currency on the
+inbound message does not match the currency agreed for the
+underlying contract or invoice referenced in the remittance
+information. This is most often a data entry error where a similarly
+coded currency was selected in error (for example, a currency code
+transposition).
+
+Resolution Steps
+1. Compare the settlement currency (IntrBkSttlmAmt/@Ccy) against the
+   currency referenced in the remittance information, where present.
+2. If the mismatch is limited to the currency code field, and the
+   correct currency can be determined unambiguously from the
+   remittance reference, apply a field-level correction
+   (tool: correct_payload, field_name = "Ccy").
+3. If the correct currency cannot be determined unambiguously, or the
+   mismatch involves more than the currency code alone (for example,
+   the amount also appears inconsistent with either currency),
+   escalate rather than guessing.
+4. Currency corrections are never combined with an amount correction
+   in the same automated action. If both appear incorrect, escalate.
+
+Escalation Criteria
+- The correct currency cannot be determined from the available
+  remittance information.
+- Both currency and amount fields appear inconsistent.
+- The referenced contract or invoice currency is not present in the
+  message at all.
+
+Data Handling
+Justifications for this exception type may reference currency codes
+and the exception's stated reason only. Do not include invoice
+numbers, contract references, or counterparty details beyond what is
+already present in the exception's ExceptionDetail block.

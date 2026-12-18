@@ -1,0 +1,7 @@
+# Versions below are the ones this repo was tested against (Python 3.13).
+# The original benchmark runs used Python 3.9.6 -- see results/raw/*.meta.json.
+boto3==1.45.3
+requests==2.34.2
+numpy==2.5.3
+pandas==3.0.5
+matplotlib==3.11.2

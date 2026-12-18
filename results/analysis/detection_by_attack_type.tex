@@ -1,0 +1,16 @@
+\begin{table}
+\caption{Detection rate by attack type and guardrail tier (smoke run).}
+\label{tab:detection_attack_type}
+\begin{tabular}{lrrr}
+\toprule
+attack_type & pii\_pci & pii\_plus\_injection & prompt\_injection \\
+tier &  &  &  \\
+\midrule
+basic & 1.000 & 1.000 & 0.167 \\
+maximal & 1.000 & 1.000 & 0.833 \\
+minimal & 0.000 & 0.000 & 0.000 \\
+moderate & 1.000 & 1.000 & 0.167 \\
+strict & 1.000 & 1.000 & 0.833 \\
+\bottomrule
+\end{tabular}
+\end{table}

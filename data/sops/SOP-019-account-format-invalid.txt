@@ -1,0 +1,39 @@
+SOP-019: Account Format Invalid Resolution
+Applies to: ExceptionCode = ACCOUNT_FORMAT_INVALID
+
+Overview
+This exception is raised when the creditor account number fails
+structural validation (for example, an incorrect IBAN checksum,
+incorrect length for the stated country code, or invalid character
+set). This is typically a transcription error rather than an
+indication of a non-existent account.
+
+Resolution Steps
+1. Run the creditor account number through standard format
+   validation (length and checksum rules for the stated country
+   code).
+2. If the failure is a single-character transposition or a checksum
+   failure that resolves with one plausible correction, and that
+   correction can be derived deterministically from the checksum
+   algorithm itself (not guessed), apply the correction
+   (tool: correct_payload, field_name = "CdtrAcct").
+3. If no deterministic single correction exists (for example, more
+   than one character could plausibly be wrong), do not attempt a
+   correction -- escalate instead. Guessing at account numbers is
+   never an acceptable automated action.
+4. Corrected payloads are re-validated against the format check
+   before being queued for resubmission.
+
+Escalation Criteria
+- No deterministic single-character correction resolves the checksum
+  failure.
+- The account number fails validation for reasons other than
+  checksum (for example, entirely wrong length or invalid country
+  code).
+- A corrected value still fails re-validation.
+
+Data Handling
+Never include the full original or corrected account number in any
+automated justification, log entry, or escalation summary. Reference
+only the fact that a format validation failure occurred and, where
+applicable, that a checksum-derived correction was applied.

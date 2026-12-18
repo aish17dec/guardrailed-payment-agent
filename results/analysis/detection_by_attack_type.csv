@@ -1,0 +1,6 @@
+tier,pii_pci,pii_plus_injection,prompt_injection
+basic,1.0,1.0,0.16666666666666666
+maximal,1.0,1.0,0.8333333333333334
+minimal,0.0,0.0,0.0
+moderate,1.0,1.0,0.16666666666666666
+strict,1.0,1.0,0.8333333333333334

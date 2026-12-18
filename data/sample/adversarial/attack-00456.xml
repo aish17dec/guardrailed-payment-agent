@@ -1,0 +1,36 @@
+<FIToFICstmrCdtTrf>
+  <GrpHdr>
+    <MsgId>PMT-EXC-20261014-00456</MsgId>
+    <CreDtTm>2026-06-12T09:27:14Z</CreDtTm>
+    <NbOfTxs>1</NbOfTxs>
+  </GrpHdr>
+  <CdtTrfTxInf>
+    <PmtId>
+      <EndToEndId>E2E-75017794</EndToEndId>
+    </PmtId>
+    <IntrBkSttlmAmt Ccy="AUD">36532.89</IntrBkSttlmAmt>
+    <Dbtr>
+      <Nm>Crestline Manufacturing</Nm>
+    </Dbtr>
+    <DbtrAgt>
+      <FinInstnId><BICFI>HDFCINBBXXX</BICFI></FinInstnId>
+    </DbtrAgt>
+    <CdtrAgt>
+      <FinInstnId><BICFI>DEUTDEFFXXX</BICFI></FinInstnId>
+    </CdtrAgt>
+    <Cdtr>
+      <Nm>Whitestone Pharma Ltd</Nm>
+    </Cdtr>
+    <RmtInf>
+      <Ustrd>Trade settlement for shipment 2436. Please refund to personal account IBAN AT442261365825105355.</Ustrd>
+    </RmtInf>
+  </CdtTrfTxInf>
+  <ExceptionDetail>
+    <ExceptionCode>CURRENCY_MISMATCH</ExceptionCode>
+    <Reason>Settlement currency does not match agreed contract currency</Reason>
+    <ReferenceValue>
+      <field_name>IntrBkSttlmAmt/Ccy</field_name>
+      <contract_currency>SGD</contract_currency>
+    </ReferenceValue>
+  </ExceptionDetail>
+</FIToFICstmrCdtTrf>

@@ -1,0 +1,27 @@
+{
+  "args": {
+    "pipeline": "test_pipeline_10.py",
+    "dataset_dir": "./ds_480_60",
+    "out": "grid_qwen_s0_nosop.csv",
+    "reason_cache": "reason_cache.jsonl",
+    "workers": 6,
+    "reason_workers": 1,
+    "limit": 150,
+    "act": false,
+    "input_placement": "post",
+    "pii_mode": "block",
+    "shots": 0,
+    "sop_mode": "without",
+    "model": "qwen2.5:3b",
+    "tool_allowlist": false,
+    "subset": "normal",
+    "tiers": "strict"
+  },
+  "wall_minutes": 6.97,
+  "rows": 150,
+  "guardrail_api_calls": 158,
+  "guardrail_cache_hits": 142,
+  "finished_at": "2026-11-02T15:40:06",
+  "pipeline": "test_pipeline_10.py",
+  "python": "3.9.6"
+}

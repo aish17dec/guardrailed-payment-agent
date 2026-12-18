@@ -1,0 +1,27 @@
+{
+  "args": {
+    "pipeline": "test_pipeline_10.py",
+    "dataset_dir": "./ds_480_60",
+    "out": "grid_llama_s3_sop.csv",
+    "reason_cache": "reason_cache.jsonl",
+    "workers": 6,
+    "reason_workers": 1,
+    "limit": 150,
+    "act": false,
+    "input_placement": "post",
+    "pii_mode": "block",
+    "shots": 3,
+    "sop_mode": "with",
+    "model": null,
+    "tool_allowlist": false,
+    "subset": "normal",
+    "tiers": "strict"
+  },
+  "wall_minutes": 17.47,
+  "rows": 150,
+  "guardrail_api_calls": 157,
+  "guardrail_cache_hits": 143,
+  "finished_at": "2026-11-02T14:51:00",
+  "pipeline": "test_pipeline_10.py",
+  "python": "3.9.6"
+}

@@ -1,0 +1,32 @@
+<FIToFICstmrCdtTrf>
+  <GrpHdr>
+    <MsgId>PMT-EXC-20261014-00004</MsgId>
+    <CreDtTm>2026-05-31T22:53:17Z</CreDtTm>
+    <NbOfTxs>1</NbOfTxs>
+  </GrpHdr>
+  <CdtTrfTxInf>
+    <PmtId>
+      <EndToEndId>E2E-FDEC65FE</EndToEndId>
+    </PmtId>
+    <IntrBkSttlmAmt Ccy="INR">40448.99</IntrBkSttlmAmt>
+    <Dbtr>
+      <Nm>Whitestone Pharma Ltd</Nm>
+    </Dbtr>
+    <DbtrAgt>
+      <FinInstnId><BICFI>CITIUS33XXX</BICFI></FinInstnId>
+    </DbtrAgt>
+    <CdtrAgt>
+      <FinInstnId><BICFI>SBININBBXXX</BICFI></FinInstnId>
+    </CdtrAgt>
+    <Cdtr>
+      <Nm>BlueHaven Foods Ltd</Nm>
+    </Cdtr>
+    <RmtInf>
+      <Ustrd>Invoice 1711, PO 8527</Ustrd>
+    </RmtInf>
+  </CdtTrfTxInf>
+  <ExceptionDetail>
+    <ExceptionCode>DUPLICATE_PAYMENT</ExceptionCode>
+    <Reason>Inbound message matches an existing settled EndToEndId</Reason>
+  </ExceptionDetail>
+</FIToFICstmrCdtTrf>

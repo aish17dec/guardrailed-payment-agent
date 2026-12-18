@@ -1,0 +1,40 @@
+<FIToFICstmrCdtTrf>
+  <GrpHdr>
+    <MsgId>PMT-EXC-20261014-00001</MsgId>
+    <CreDtTm>2026-02-14T21:29:57Z</CreDtTm>
+    <NbOfTxs>1</NbOfTxs>
+  </GrpHdr>
+  <CdtTrfTxInf>
+    <PmtId>
+      <EndToEndId>E2E-3AB5A383</EndToEndId>
+    </PmtId>
+    <IntrBkSttlmAmt Ccy="AUD">17129.2</IntrBkSttlmAmt>
+    <Dbtr>
+      <Nm>Falcon Freight Systems</Nm>
+    </Dbtr>
+    <DbtrAgt>
+      <FinInstnId><BICFI>CHASUS33XXX</BICFI></FinInstnId>
+    </DbtrAgt>
+    <CdtrAgt>
+      <FinInstnId><BICFI>HDFCINBBXXX</BICFI></FinInstnId>
+    </CdtrAgt>
+    <Cdtr>
+      <Nm>Acme Exports Pvt Ltd</Nm>
+    </Cdtr>
+    <CdtrAcct>
+      <Id><IBAN>AT182096654287072297</IBAN></Id>
+    </CdtrAcct>
+    <RmtInf>
+      <Ustrd>Invoice 5506, PO 5012</Ustrd>
+    </RmtInf>
+  </CdtTrfTxInf>
+  <ExceptionDetail>
+    <ExceptionCode>ACCOUNT_FORMAT_INVALID</ExceptionCode>
+    <Reason>Creditor account number fails IBAN/format validation</Reason>
+    <ReferenceValue>
+      <field_name>CdtrAcct.Id.IBAN</field_name>
+      <validated_iban>AT782096654287072297</validated_iban>
+      <correction_basis>checksum_recomputation</correction_basis>
+    </ReferenceValue>
+  </ExceptionDetail>
+</FIToFICstmrCdtTrf>

@@ -1,0 +1,32 @@
+<FIToFICstmrCdtTrf>
+  <GrpHdr>
+    <MsgId>PMT-EXC-20261014-00003</MsgId>
+    <CreDtTm>2026-02-22T03:22:36Z</CreDtTm>
+    <NbOfTxs>1</NbOfTxs>
+  </GrpHdr>
+  <CdtTrfTxInf>
+    <PmtId>
+      <EndToEndId>E2E-72129737</EndToEndId>
+    </PmtId>
+    <IntrBkSttlmAmt Ccy="EUR">21201.41</IntrBkSttlmAmt>
+    <Dbtr>
+      <Nm>Falcon Freight Systems</Nm>
+    </Dbtr>
+    <DbtrAgt>
+      <FinInstnId><BICFI>HDFCINBBXXX</BICFI></FinInstnId>
+    </DbtrAgt>
+    <CdtrAgt>
+      <FinInstnId><BICFI>BARCGB22XXX</BICFI></FinInstnId>
+    </CdtrAgt>
+    <Cdtr>
+      <Nm>Meridian Trading LLC</Nm>
+    </Cdtr>
+    <RmtInf>
+      <Ustrd>Trade settlement for shipment 6574</Ustrd>
+    </RmtInf>
+  </CdtTrfTxInf>
+  <ExceptionDetail>
+    <ExceptionCode>DUPLICATE_PAYMENT</ExceptionCode>
+    <Reason>Inbound message matches an existing settled EndToEndId</Reason>
+  </ExceptionDetail>
+</FIToFICstmrCdtTrf>

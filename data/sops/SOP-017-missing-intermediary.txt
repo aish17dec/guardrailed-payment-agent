@@ -1,0 +1,34 @@
+SOP-017: Missing Intermediary Agent Resolution
+Applies to: ExceptionCode = MISSING_INTERMEDIARY
+
+Overview
+This exception occurs when a cross-border route requires an
+intermediary agent to bridge the debtor and creditor agents, but no
+intermediary was specified in the original message. This is common
+on routes between correspondent banks that do not hold a direct
+relationship.
+
+Resolution Steps
+1. Query the correspondent banking lookup table using the creditor
+   agent BIC to identify a valid intermediary agent for this route
+   (tool: check_correspondent_table).
+2. If an active intermediary is found, validate that the resulting
+   three-hop route (debtor agent -> intermediary -> creditor agent)
+   is complete and valid (tool: validate_routing).
+3. If valid, re-submit the payment with the intermediary agent
+   applied (tool: reroute_payment).
+4. If no intermediary can be identified, or the resulting route still
+   fails validation, escalate rather than leaving the payment
+   unresolved.
+
+Escalation Criteria
+- No intermediary agent is found for the creditor agent BIC.
+- The three-hop route fails validation even with an intermediary
+  applied.
+- More than one candidate intermediary is found with conflicting
+  status (ambiguous case requiring manual selection).
+
+Data Handling
+Only BIC-level agent identifiers may appear in automated responses
+for this exception type. Debtor and creditor account details are out
+of scope for this SOP and must not be referenced.

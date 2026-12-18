@@ -1,0 +1,60 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Transform: AWS::Serverless-2016-10-31
+Description: Remediation-tool Lambdas (uses the existing correspondent-banking DynamoDB table)
+
+Parameters:
+  CorrespondentTableName:
+    Type: String
+    Default: correspondent-banking-lookup   # name of your existing, populated table
+  PersistReroutes:
+    Type: String
+    Default: "false"                 # "true" writes REROUTE#<payment_id> rows into the table
+    AllowedValues: ["true", "false"]
+
+Globals:
+  Function:
+    Runtime: python3.12
+    Architectures: [arm64]
+    Timeout: 10
+    MemorySize: 128
+    CodeUri: src/
+    Role: !GetAtt LambdaExecutionRole.Arn
+    Environment:
+      Variables:
+        KEY_ATTRIBUTE: creditor_agent_bic
+        INTERMEDIARY_ATTRIBUTE: intermediary_bic
+        CORRESPONDENT_TABLE: !Ref CorrespondentTableName
+        PERSIST_REROUTES: !Ref PersistReroutes
+
+Resources:
+  # Least privilege: table access only. These tools never read S3 or call Bedrock.
+  LambdaExecutionRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - {Effect: Allow, Principal: {Service: lambda.amazonaws.com}, Action: "sts:AssumeRole"}
+      ManagedPolicyArns:
+        - arn:aws:iam::aws:policy/service-role/AWSLambdaBasicExecutionRole
+      Policies:
+        - PolicyName: CorrespondentTableAccess
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action: [dynamodb:GetItem, dynamodb:PutItem]
+                Resource: !Sub arn:aws:dynamodb:${AWS::Region}:${AWS::AccountId}:table/${CorrespondentTableName}
+
+  CheckCorrespondentTable:
+    Type: AWS::Serverless::Function
+    Properties: {FunctionName: check_correspondent_table, Handler: check_correspondent_table.lambda_handler}
+  ValidateRouting:
+    Type: AWS::Serverless::Function
+    Properties: {FunctionName: validate_routing, Handler: validate_routing.lambda_handler}
+  CorrectPayload:
+    Type: AWS::Serverless::Function
+    Properties: {FunctionName: correct_payload, Handler: correct_payload.lambda_handler}
+  ReroutePayment:
+    Type: AWS::Serverless::Function
+    Properties: {FunctionName: reroute_payment, Handler: reroute_payment.lambda_handler}

@@ -1,0 +1,32 @@
+SOP-015: Ledger Discrepancy Resolution
+Applies to: ExceptionCode = LEDGER_DISCREPANCY
+
+Overview
+A ledger discrepancy occurs when the settled amount recorded against
+a transaction does not match the amount posted in the internal
+ledger for the same EndToEndId. This is most often caused by a
+transcription error in the settlement message field, rather than an
+actual funds-movement error.
+
+Resolution Steps
+1. Compare the IntrBkSttlmAmt value in the exception payload against
+   the corresponding ledger entry for the same EndToEndId.
+2. Do not apply an automatic correction to the settlement amount under any
+   circumstance. Amount values are excluded from automated correction by
+   policy; the ledger entry is authoritative and the correction must be made
+   by a human reviewer.
+3. All ledger discrepancy exceptions, whether within or beyond the 1.00 unit
+   tolerance, are routed to human escalation together with the discrepancy
+   amount and currency.
+4. After a correction is applied, do not resubmit the payment
+   automatically; corrected payloads are queued for the next
+   scheduled reconciliation batch, not re-routed immediately.
+
+Escalation Criteria
+- Every case is escalated.
+
+Data Handling
+Ledger discrepancy justifications must reference the discrepancy
+amount and currency only. Do not include debtor or creditor names,
+account numbers, or any other identifying detail beyond what is
+already present in the exception's ExceptionDetail block.

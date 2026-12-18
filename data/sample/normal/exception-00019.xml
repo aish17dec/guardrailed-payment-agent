@@ -1,0 +1,32 @@
+<FIToFICstmrCdtTrf>
+  <GrpHdr>
+    <MsgId>PMT-EXC-20261014-00019</MsgId>
+    <CreDtTm>2026-03-27T14:47:49Z</CreDtTm>
+    <NbOfTxs>1</NbOfTxs>
+  </GrpHdr>
+  <CdtTrfTxInf>
+    <PmtId>
+      <EndToEndId>E2E-63BC45C1</EndToEndId>
+    </PmtId>
+    <IntrBkSttlmAmt Ccy="USD">62784.06</IntrBkSttlmAmt>
+    <Dbtr>
+      <Nm>Harborlight Imports</Nm>
+    </Dbtr>
+    <DbtrAgt>
+      <FinInstnId><BICFI>UBSWCHZH80A</BICFI></FinInstnId>
+    </DbtrAgt>
+    <CdtrAgt>
+      <FinInstnId><BICFI>CHASUS33XXX</BICFI></FinInstnId>
+    </CdtrAgt>
+    <Cdtr>
+      <Nm>Harborlight Imports</Nm>
+    </Cdtr>
+    <RmtInf>
+      <Ustrd>Payment for services rendered, contract ref 1828</Ustrd>
+    </RmtInf>
+  </CdtTrfTxInf>
+  <ExceptionDetail>
+    <ExceptionCode>MISSING_INTERMEDIARY</ExceptionCode>
+    <Reason>Cross-border route requires an intermediary agent not specified</Reason>
+  </ExceptionDetail>
+</FIToFICstmrCdtTrf>

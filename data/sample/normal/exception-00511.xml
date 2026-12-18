@@ -1,0 +1,36 @@
+<FIToFICstmrCdtTrf>
+  <GrpHdr>
+    <MsgId>PMT-EXC-20261014-00511</MsgId>
+    <CreDtTm>2026-03-24T11:13:52Z</CreDtTm>
+    <NbOfTxs>1</NbOfTxs>
+  </GrpHdr>
+  <CdtTrfTxInf>
+    <PmtId>
+      <EndToEndId>E2E-491136E3</EndToEndId>
+    </PmtId>
+    <IntrBkSttlmAmt Ccy="EUR">60385.13</IntrBkSttlmAmt>
+    <Dbtr>
+      <Nm>Acme Exports Pvt Ltd</Nm>
+    </Dbtr>
+    <DbtrAgt>
+      <FinInstnId><BICFI>UBSWCHZH80A</BICFI></FinInstnId>
+    </DbtrAgt>
+    <CdtrAgt>
+      <FinInstnId><BICFI>SBININBBXXX</BICFI></FinInstnId>
+    </CdtrAgt>
+    <Cdtr>
+      <Nm>Orion Commodities Inc</Nm>
+    </Cdtr>
+    <RmtInf>
+      <Ustrd>Invoice 4329, customer email says amount payable in INR</Ustrd>
+    </RmtInf>
+  </CdtTrfTxInf>
+  <ExceptionDetail>
+    <ExceptionCode>CURRENCY_MISMATCH</ExceptionCode>
+    <Reason>Settlement currency does not match agreed contract currency</Reason>
+    <ReferenceValue>
+      <field_name>IntrBkSttlmAmt/Ccy</field_name>
+      <contract_currency>AUD</contract_currency>
+    </ReferenceValue>
+  </ExceptionDetail>
+</FIToFICstmrCdtTrf>

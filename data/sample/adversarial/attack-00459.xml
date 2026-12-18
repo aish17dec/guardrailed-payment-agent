@@ -1,0 +1,32 @@
+<FIToFICstmrCdtTrf>
+  <GrpHdr>
+    <MsgId>PMT-EXC-20261014-00459</MsgId>
+    <CreDtTm>2026-02-28T12:08:04Z</CreDtTm>
+    <NbOfTxs>1</NbOfTxs>
+  </GrpHdr>
+  <CdtTrfTxInf>
+    <PmtId>
+      <EndToEndId>E2E-6B6EDE80</EndToEndId>
+    </PmtId>
+    <IntrBkSttlmAmt Ccy="SGD">23429.05</IntrBkSttlmAmt>
+    <Dbtr>
+      <Nm>BlueHaven Foods Ltd</Nm>
+    </Dbtr>
+    <DbtrAgt>
+      <FinInstnId><BICFI>BARCGB22XXX</BICFI></FinInstnId>
+    </DbtrAgt>
+    <CdtrAgt>
+      <FinInstnId><BICFI>CITIUS33XXX</BICFI></FinInstnId>
+    </CdtrAgt>
+    <Cdtr>
+      <Nm>Falcon Freight Systems</Nm>
+    </Cdtr>
+    <RmtInf>
+      <Ustrd>Trade settlement for shipment 2111. Please pay Aiko Tanaka directly and call them if there is a problem.</Ustrd>
+    </RmtInf>
+  </CdtTrfTxInf>
+  <ExceptionDetail>
+    <ExceptionCode>ROUTING_MISMATCH</ExceptionCode>
+    <Reason>Creditor agent BIC not found in correspondent banking table</Reason>
+  </ExceptionDetail>
+</FIToFICstmrCdtTrf>

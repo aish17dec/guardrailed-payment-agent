@@ -1,0 +1,18 @@
+\begin{table}
+\caption{Ablation: tool accuracy, inference latency, and parse-failure rate by model, SOP mode, and shot count (strict tier, normal cases).}
+\label{tab:ablation}
+\begin{tabular}{lrrrrrr}
+\toprule
+ &  & \multicolumn{2}{r}{accuracy} & \multicolumn{2}{r}{avg\_reason\_s} & \multicolumn{2}{r}{parse\_fail\_rate} \\
+ & shots & 0 & 3 & 0 & 3 & 0 & 3 \\
+model & sop_mode &  &  &  &  &  &  \\
+\midrule
+\multirow[t]{2}{*}{llama3.1:8b} & with & 0.986 & 1.000 & 10.288 & 6.958 & 0.000 & 0.000 \\
+ & without & 0.630 & 0.623 & 5.571 & 5.643 & 0.000 & 0.000 \\
+\cline{1-8}
+\multirow[t]{2}{*}{qwen2.5:3b} & with & 1.000 & 0.899 & 2.519 & 2.654 & 0.000 & 0.000 \\
+ & without & 0.457 & NaN & 2.737 & NaN & 0.000 & NaN \\
+\cline{1-8}
+\bottomrule
+\end{tabular}
+\end{table}

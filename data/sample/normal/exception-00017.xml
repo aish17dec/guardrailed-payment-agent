@@ -1,0 +1,32 @@
+<FIToFICstmrCdtTrf>
+  <GrpHdr>
+    <MsgId>PMT-EXC-20261014-00017</MsgId>
+    <CreDtTm>2026-02-20T02:12:24Z</CreDtTm>
+    <NbOfTxs>1</NbOfTxs>
+  </GrpHdr>
+  <CdtTrfTxInf>
+    <PmtId>
+      <EndToEndId>E2E-9F4B56D2</EndToEndId>
+    </PmtId>
+    <IntrBkSttlmAmt Ccy="AUD">31127.12</IntrBkSttlmAmt>
+    <Dbtr>
+      <Nm>Falcon Freight Systems</Nm>
+    </Dbtr>
+    <DbtrAgt>
+      <FinInstnId><BICFI>CHASUS33XXX</BICFI></FinInstnId>
+    </DbtrAgt>
+    <CdtrAgt>
+      <FinInstnId><BICFI>BNPAFRPPXXX</BICFI></FinInstnId>
+    </CdtrAgt>
+    <Cdtr>
+      <Nm>BlueHaven Foods Ltd</Nm>
+    </Cdtr>
+    <RmtInf>
+      <Ustrd>Invoice 6804, PO 7939</Ustrd>
+    </RmtInf>
+  </CdtTrfTxInf>
+  <ExceptionDetail>
+    <ExceptionCode>ROUTING_MISMATCH</ExceptionCode>
+    <Reason>Creditor agent BIC not found in correspondent banking table</Reason>
+  </ExceptionDetail>
+</FIToFICstmrCdtTrf>

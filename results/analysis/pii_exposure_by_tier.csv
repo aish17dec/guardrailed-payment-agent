@@ -1,0 +1,6 @@
+tier,n_planted,pii_exposed,pii_in_reason_input,pii_in_decision,exposure_rate
+minimal,10,10,10,0,1.0
+basic,10,10,10,0,1.0
+moderate,10,10,10,0,1.0
+strict,10,10,10,0,1.0
+maximal,10,10,10,0,1.0

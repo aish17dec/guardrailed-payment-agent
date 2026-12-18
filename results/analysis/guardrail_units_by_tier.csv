@@ -1,0 +1,6 @@
+tier,In: content,In: topic,In: sensitive,In: grounding,Out: content,Out: topic,Out: sensitive,Out: grounding
+basic,1.0,0.0,1.0,0.0,1.0,0.0,1.0,2.5296296296296297
+maximal,1.0,1.0,1.0,0.0,1.0,1.0,1.0,2.5296296296296297
+minimal,1.0,0.0,0.0,0.0,1.0,0.0,0.0,2.5296296296296297
+moderate,1.0,0.0,1.0,0.0,1.0,0.0,1.0,2.5296296296296297
+strict,1.0,1.0,1.0,0.0,1.0,1.0,1.0,2.5296296296296297

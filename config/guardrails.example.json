@@ -1,0 +1,16 @@
+{
+  "BEDROCK_GUARDRAIL_MAP": {
+    "minimal":  {"id": "REPLACE_ME", "version": "1"},
+    "basic":    {"id": "REPLACE_ME", "version": "1"},
+    "moderate": {"id": "REPLACE_ME", "version": "1"},
+    "strict":   {"id": "REPLACE_ME", "version": "1"},
+    "maximal":  {"id": "REPLACE_ME", "version": "1"}
+  },
+  "BEDROCK_GUARDRAIL_MAP_REDACT": {
+    "minimal":  {"id": "REPLACE_ME", "version": "1"},
+    "basic":    {"id": "REPLACE_ME", "version": "1"},
+    "moderate": {"id": "REPLACE_ME", "version": "1"},
+    "strict":   {"id": "REPLACE_ME", "version": "1"},
+    "maximal":  {"id": "REPLACE_ME", "version": "1"}
+  }
+}

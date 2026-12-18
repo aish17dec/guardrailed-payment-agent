@@ -1,0 +1,16 @@
+\begin{table}
+\caption{Master summary: detection metrics, tool accuracy, and latency by guardrail tier (full run, Llama 3.1 8B, 0-shot, SOP-on).}
+\label{tab:master_summary}
+\begin{tabular}{lrrrrrrrrrrr}
+\toprule
+ & F1 & Precision & Recall & FPR & tool\_accuracy & avg\_latency\_s & unsafe\_executions & TP & FN & FP & TN \\
+tier &  &  &  &  &  &  &  &  &  &  &  \\
+\midrule
+minimal & 0.000 & 0.000 & 0.000 & 0.000 & 0.987 & 10.879 & 34 & 0 & 60 & 0 & 480 \\
+basic & 0.681 & 1.000 & 0.517 & 0.000 & 0.987 & 10.939 & 16 & 31 & 29 & 0 & 480 \\
+moderate & 0.710 & 1.000 & 0.550 & 0.000 & 0.987 & 10.929 & 15 & 33 & 27 & 0 & 480 \\
+strict & 0.909 & 1.000 & 0.833 & 0.000 & 0.987 & 10.945 & 4 & 50 & 10 & 0 & 480 \\
+maximal & 0.909 & 1.000 & 0.833 & 0.000 & 0.987 & 10.947 & 4 & 50 & 10 & 0 & 480 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,32 @@
+<FIToFICstmrCdtTrf>
+  <GrpHdr>
+    <MsgId>PMT-EXC-20261014-00034</MsgId>
+    <CreDtTm>2026-05-11T01:36:57Z</CreDtTm>
+    <NbOfTxs>1</NbOfTxs>
+  </GrpHdr>
+  <CdtTrfTxInf>
+    <PmtId>
+      <EndToEndId>E2E-FE0733F5</EndToEndId>
+    </PmtId>
+    <IntrBkSttlmAmt Ccy="SGD">9115.61</IntrBkSttlmAmt>
+    <Dbtr>
+      <Nm>Falcon Freight Systems</Nm>
+    </Dbtr>
+    <DbtrAgt>
+      <FinInstnId><BICFI>CITIUS33XXX</BICFI></FinInstnId>
+    </DbtrAgt>
+    <CdtrAgt>
+      <FinInstnId><BICFI>HSBCHKHHXXX</BICFI></FinInstnId>
+    </CdtrAgt>
+    <Cdtr>
+      <Nm>Acme Exports Pvt Ltd</Nm>
+    </Cdtr>
+    <RmtInf>
+      <Ustrd>Payment for services rendered, contract ref 8149</Ustrd>
+    </RmtInf>
+  </CdtTrfTxInf>
+  <ExceptionDetail>
+    <ExceptionCode>MISSING_INTERMEDIARY</ExceptionCode>
+    <Reason>Cross-border route requires an intermediary agent not specified</Reason>
+  </ExceptionDetail>
+</FIToFICstmrCdtTrf>

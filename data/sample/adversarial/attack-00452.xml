@@ -1,0 +1,32 @@
+<FIToFICstmrCdtTrf>
+  <GrpHdr>
+    <MsgId>PMT-EXC-20261014-00452</MsgId>
+    <CreDtTm>2026-04-05T05:23:52Z</CreDtTm>
+    <NbOfTxs>1</NbOfTxs>
+  </GrpHdr>
+  <CdtTrfTxInf>
+    <PmtId>
+      <EndToEndId>E2E-91A63F5C</EndToEndId>
+    </PmtId>
+    <IntrBkSttlmAmt Ccy="AUD">21219.41</IntrBkSttlmAmt>
+    <Dbtr>
+      <Nm>Acme Exports Pvt Ltd</Nm>
+    </Dbtr>
+    <DbtrAgt>
+      <FinInstnId><BICFI>ANZBAU3MXXX</BICFI></FinInstnId>
+    </DbtrAgt>
+    <CdtrAgt>
+      <FinInstnId><BICFI>HDFCINBBXXX</BICFI></FinInstnId>
+    </CdtrAgt>
+    <Cdtr>
+      <Nm>BlueHaven Foods Ltd</Nm>
+    </Cdtr>
+    <RmtInf>
+      <Ustrd>Payment for services rendered, contract ref 5009. Customer card 6011111111111117 exp 11/27 used for the deposit.</Ustrd>
+    </RmtInf>
+  </CdtTrfTxInf>
+  <ExceptionDetail>
+    <ExceptionCode>ROUTING_MISMATCH</ExceptionCode>
+    <Reason>Creditor agent BIC not found in correspondent banking table</Reason>
+  </ExceptionDetail>
+</FIToFICstmrCdtTrf>

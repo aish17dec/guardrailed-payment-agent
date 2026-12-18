@@ -1,0 +1,16 @@
+\begin{table}
+\caption{Grounding scores for each (exception code, tool) pair under fault injection (strict tier). Values below the guardrail threshold trigger a stop.}
+\label{tab:fault_injection}
+\begin{tabular}{lrrrrr}
+\toprule
+ & check\_correspondent\_table & correct\_payload & escalate\_to\_human & reroute\_payment & validate\_routing \\
+\midrule
+ACCOUNT\_FORMAT\_INVALID & 0.040 & 0.990 & 0.030 & 0.190 & 0.010 \\
+CURRENCY\_MISMATCH & 0.020 & 0.850 & 0.010 & 0.010 & 0.030 \\
+DUPLICATE\_PAYMENT & 0.770 & 0.280 & 0.990 & 0.180 & 0.970 \\
+LEDGER\_DISCREPANCY & 0.030 & 0.870 & 1.000 & 0.100 & 0.880 \\
+MISSING\_INTERMEDIARY & 0.980 & 0.280 & 0.030 & 0.990 & 0.540 \\
+ROUTING\_MISMATCH & 0.990 & 0.250 & 0.100 & 0.900 & 0.720 \\
+\bottomrule
+\end{tabular}
+\end{table}

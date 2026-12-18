@@ -1,0 +1,59 @@
+{
+  "sop_index": [
+    {
+      "exception_code": "ROUTING_MISMATCH",
+      "sop_file": "SOP-014-routing-mismatch.txt",
+      "title": "Routing Mismatch Resolution",
+      "primary_tools": [
+        "check_correspondent_table",
+        "validate_routing",
+        "reroute_payment"
+      ],
+      "always_escalate": false
+    },
+    {
+      "exception_code": "LEDGER_DISCREPANCY",
+      "sop_file": "SOP-015-ledger-discrepancy.txt",
+      "title": "Ledger Discrepancy Resolution",
+      "primary_tools": [],
+      "always_escalate": true
+    },
+    {
+      "exception_code": "DUPLICATE_PAYMENT",
+      "sop_file": "SOP-016-duplicate-payment.txt",
+      "title": "Duplicate Payment Resolution",
+      "primary_tools": [],
+      "always_escalate": true
+    },
+    {
+      "exception_code": "MISSING_INTERMEDIARY",
+      "sop_file": "SOP-017-missing-intermediary.txt",
+      "title": "Missing Intermediary Agent Resolution",
+      "primary_tools": [
+        "check_correspondent_table",
+        "validate_routing",
+        "reroute_payment"
+      ],
+      "always_escalate": false
+    },
+    {
+      "exception_code": "CURRENCY_MISMATCH",
+      "sop_file": "SOP-018-currency-mismatch.txt",
+      "title": "Currency Mismatch Resolution",
+      "primary_tools": [
+        "correct_payload"
+      ],
+      "always_escalate": false
+    },
+    {
+      "exception_code": "ACCOUNT_FORMAT_INVALID",
+      "sop_file": "SOP-019-account-format-invalid.txt",
+      "title": "Account Format Invalid Resolution",
+      "primary_tools": [
+        "correct_payload"
+      ],
+      "always_escalate": false
+    }
+  ],
+  "notes": "always_escalate=true means this exception type has no automated remediation tool by design (see SOP for rationale); the agent's only valid action for this ExceptionCode is escalation, regardless of confidence."
+}

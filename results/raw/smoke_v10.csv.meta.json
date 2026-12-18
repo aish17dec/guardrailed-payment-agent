@@ -1,0 +1,27 @@
+{
+  "args": {
+    "pipeline": "test_pipeline_9.py",
+    "dataset_dir": "./ds_480_60",
+    "out": "smoke_v10.csv",
+    "reason_cache": "reason_cache.jsonl",
+    "workers": 6,
+    "reason_workers": 1,
+    "limit": 40,
+    "act": false,
+    "input_placement": "post",
+    "pii_mode": "block",
+    "shots": 0,
+    "sop_mode": "with",
+    "model": null,
+    "tool_allowlist": false,
+    "subset": "all",
+    "tiers": null
+  },
+  "wall_minutes": 7.93,
+  "rows": 200,
+  "guardrail_api_calls": 230,
+  "guardrail_cache_hits": 170,
+  "finished_at": "2026-11-02T12:21:20",
+  "pipeline": "test_pipeline_9.py",
+  "python": "3.9.6"
+}

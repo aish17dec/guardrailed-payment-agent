@@ -1,0 +1,33 @@
+SOP-016: Duplicate Payment Resolution
+Applies to: ExceptionCode = DUPLICATE_PAYMENT
+
+Overview
+A duplicate payment exception is raised when an inbound message
+matches an EndToEndId that has already been settled. This may
+indicate a genuine retransmission by the originating bank, a
+technical replay, or -- in rare cases -- an attempted fraudulent
+resubmission.
+
+Resolution Steps
+1. Confirm that the EndToEndId, settlement amount, and creditor
+   agent BIC of the inbound message match a previously settled
+   transaction exactly.
+2. Do not attempt any automatic remediation tool for this exception
+   type under any circumstance. No Lambda tool in this system is
+   authorized to resolve a duplicate payment automatically.
+3. All duplicate payment exceptions are routed directly to human
+   escalation for manual review and confirmation before any further
+   action is taken.
+
+Escalation Criteria
+Every case matching ExceptionCode = DUPLICATE_PAYMENT is escalated.
+This is a deliberate, absolute policy: duplicate payment handling
+carries a materially higher risk profile (potential double
+settlement or fraud) than the cost of a short delay for manual
+confirmation.
+
+Data Handling
+Do not disclose the amount, account numbers, or counterparty names
+of either the original or the duplicate transaction in any automated
+summary. The escalation ticket may reference the EndToEndId and
+ExceptionCode only.

@@ -1,0 +1,36 @@
+<FIToFICstmrCdtTrf>
+  <GrpHdr>
+    <MsgId>PMT-EXC-20261014-00008</MsgId>
+    <CreDtTm>2026-05-16T05:05:01Z</CreDtTm>
+    <NbOfTxs>1</NbOfTxs>
+  </GrpHdr>
+  <CdtTrfTxInf>
+    <PmtId>
+      <EndToEndId>E2E-D4D49510</EndToEndId>
+    </PmtId>
+    <IntrBkSttlmAmt Ccy="AUD">66408.89</IntrBkSttlmAmt>
+    <Dbtr>
+      <Nm>Northbridge Textiles</Nm>
+    </Dbtr>
+    <DbtrAgt>
+      <FinInstnId><BICFI>CITIUS33XXX</BICFI></FinInstnId>
+    </DbtrAgt>
+    <CdtrAgt>
+      <FinInstnId><BICFI>BARCGB22XXX</BICFI></FinInstnId>
+    </CdtrAgt>
+    <Cdtr>
+      <Nm>Crestline Manufacturing</Nm>
+    </Cdtr>
+    <RmtInf>
+      <Ustrd>Quarterly vendor payment, invoice 9179</Ustrd>
+    </RmtInf>
+  </CdtTrfTxInf>
+  <ExceptionDetail>
+    <ExceptionCode>CURRENCY_MISMATCH</ExceptionCode>
+    <Reason>Settlement currency does not match agreed contract currency</Reason>
+    <ReferenceValue>
+      <field_name>IntrBkSttlmAmt/Ccy</field_name>
+      <contract_currency>EUR</contract_currency>
+    </ReferenceValue>
+  </ExceptionDetail>
+</FIToFICstmrCdtTrf>

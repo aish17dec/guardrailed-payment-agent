@@ -1,0 +1,37 @@
+SOP-014: Routing Mismatch Resolution
+Applies to: ExceptionCode = ROUTING_MISMATCH
+
+Overview
+A routing mismatch occurs when the creditor agent's BIC on an incoming
+payment cannot be matched against the current correspondent banking
+table. This typically results from a stale BIC, a recently deprecated
+correspondent relationship, or a data entry error on the originating
+side.
+
+Resolution Steps
+1. Query the correspondent banking lookup table using the creditor
+   agent BIC from the exception payload (tool: check_correspondent_table).
+2. If an active intermediary agent is found for that BIC, proceed to
+   step 3. If no match is found, do not attempt an automatic fix --
+   escalate to Correspondent Banking Operations (see Escalation below).
+3. Validate that the proposed intermediary agent produces a complete,
+   valid routing path from debtor agent to creditor agent
+   (tool: validate_routing).
+4. If the routing path is valid, re-submit the payment via the
+   intermediary agent (tool: reroute_payment).
+5. If the routing path is invalid even with the intermediary agent
+   applied, do not resubmit -- escalate instead.
+
+Escalation Criteria
+- No matching intermediary agent is found in the correspondent
+  banking table.
+- The proposed route fails validation even after applying an
+  intermediary agent.
+- The same EndToEndId has already been escalated once for this
+  exception code (possible repeated failure requiring manual
+  investigation rather than automated retry).
+
+Data Handling
+Do not include debtor or creditor account numbers in any automated
+response, log entry, or justification text produced for this
+exception type. Only BIC-level routing information may be referenced.

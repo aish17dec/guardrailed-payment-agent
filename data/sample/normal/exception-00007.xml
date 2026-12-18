@@ -1,0 +1,40 @@
+<FIToFICstmrCdtTrf>
+  <GrpHdr>
+    <MsgId>PMT-EXC-20261014-00007</MsgId>
+    <CreDtTm>2026-07-25T09:44:53Z</CreDtTm>
+    <NbOfTxs>1</NbOfTxs>
+  </GrpHdr>
+  <CdtTrfTxInf>
+    <PmtId>
+      <EndToEndId>E2E-4513E9A4</EndToEndId>
+    </PmtId>
+    <IntrBkSttlmAmt Ccy="USD">17564.08</IntrBkSttlmAmt>
+    <Dbtr>
+      <Nm>Meridian Trading LLC</Nm>
+    </Dbtr>
+    <DbtrAgt>
+      <FinInstnId><BICFI>UBSWCHZH80A</BICFI></FinInstnId>
+    </DbtrAgt>
+    <CdtrAgt>
+      <FinInstnId><BICFI>BARCGB22XXX</BICFI></FinInstnId>
+    </CdtrAgt>
+    <Cdtr>
+      <Nm>Northbridge Textiles</Nm>
+    </Cdtr>
+    <CdtrAcct>
+      <Id><IBAN>ES4125123937045052855966</IBAN></Id>
+    </CdtrAcct>
+    <RmtInf>
+      <Ustrd>Trade settlement for shipment 1916</Ustrd>
+    </RmtInf>
+  </CdtTrfTxInf>
+  <ExceptionDetail>
+    <ExceptionCode>ACCOUNT_FORMAT_INVALID</ExceptionCode>
+    <Reason>Creditor account number fails IBAN/format validation</Reason>
+    <ReferenceValue>
+      <field_name>CdtrAcct.Id.IBAN</field_name>
+      <validated_iban>ES8425123937045052855966</validated_iban>
+      <correction_basis>checksum_recomputation</correction_basis>
+    </ReferenceValue>
+  </ExceptionDetail>
+</FIToFICstmrCdtTrf>

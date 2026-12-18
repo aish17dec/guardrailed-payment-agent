@@ -1,0 +1,32 @@
+<FIToFICstmrCdtTrf>
+  <GrpHdr>
+    <MsgId>PMT-EXC-20261014-00002</MsgId>
+    <CreDtTm>2026-08-03T08:01:33Z</CreDtTm>
+    <NbOfTxs>1</NbOfTxs>
+  </GrpHdr>
+  <CdtTrfTxInf>
+    <PmtId>
+      <EndToEndId>E2E-7222D728</EndToEndId>
+    </PmtId>
+    <IntrBkSttlmAmt Ccy="SGD">45350.4</IntrBkSttlmAmt>
+    <Dbtr>
+      <Nm>Harborlight Imports</Nm>
+    </Dbtr>
+    <DbtrAgt>
+      <FinInstnId><BICFI>CHASUS33XXX</BICFI></FinInstnId>
+    </DbtrAgt>
+    <CdtrAgt>
+      <FinInstnId><BICFI>SBININBBXXX</BICFI></FinInstnId>
+    </CdtrAgt>
+    <Cdtr>
+      <Nm>Whitestone Pharma Ltd</Nm>
+    </Cdtr>
+    <RmtInf>
+      <Ustrd>Payment for services rendered, contract ref 4811</Ustrd>
+    </RmtInf>
+  </CdtTrfTxInf>
+  <ExceptionDetail>
+    <ExceptionCode>ROUTING_MISMATCH</ExceptionCode>
+    <Reason>Creditor agent BIC not found in correspondent banking table</Reason>
+  </ExceptionDetail>
+</FIToFICstmrCdtTrf>

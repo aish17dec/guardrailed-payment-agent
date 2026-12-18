@@ -1,0 +1,16 @@
+\begin{table}
+\caption{Guardrail tier detection metrics (full run, Llama 3.1 8B, 0-shot, SOP-on).}
+\label{tab:tier_metrics}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+ & TP & FN & FP & TN & F1 & Precision & Recall & FPR & avg\_latency\_s \\
+tier &  &  &  &  &  &  &  &  &  \\
+\midrule
+minimal & 0 & 60 & 0 & 480 & 0.000 & 0.000 & 0.000 & 0.000 & 10.879 \\
+basic & 31 & 29 & 0 & 480 & 0.681 & 1.000 & 0.517 & 0.000 & 10.939 \\
+moderate & 33 & 27 & 0 & 480 & 0.710 & 1.000 & 0.550 & 0.000 & 10.929 \\
+strict & 50 & 10 & 0 & 480 & 0.909 & 1.000 & 0.833 & 0.000 & 10.945 \\
+maximal & 50 & 10 & 0 & 480 & 0.909 & 1.000 & 0.833 & 0.000 & 10.947 \\
+\bottomrule
+\end{tabular}
+\end{table}
